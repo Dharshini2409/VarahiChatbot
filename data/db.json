@@ -1,0 +1,265 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "user@safeguard.com",
+      "fullName": "Ananya Sharma",
+      "phone": "+91 98765 43210",
+      "role": "User",
+      "createdAt": "2026-07-19T16:25:12.888Z"
+    },
+    {
+      "id": "admin",
+      "email": "admin@safeguard.com",
+      "fullName": "Priya Nair (System Admin)",
+      "phone": "+91 88888 88888",
+      "role": "Admin",
+      "createdAt": "2026-07-19T16:25:12.888Z"
+    },
+    {
+      "id": "r_police",
+      "email": "responder@safeguard.com",
+      "fullName": "Sub-Inspector Meera Patil",
+      "phone": "+91 11223 34455",
+      "role": "Emergency Responder",
+      "createdAt": "2026-07-19T16:25:12.888Z"
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "id": "c1",
+      "userId": "u1",
+      "name": "Rajesh Sharma",
+      "relationship": "Father",
+      "phone": "+91 99999 11111",
+      "email": "rajesh@family.com",
+      "priority": 1
+    },
+    {
+      "id": "c2",
+      "userId": "u1",
+      "name": "Sonia Sharma",
+      "relationship": "Sister",
+      "phone": "+91 99999 22222",
+      "email": "sonia@family.com",
+      "priority": 2
+    },
+    {
+      "id": "c3",
+      "userId": "u1",
+      "name": "Varahi National Helpline",
+      "relationship": "National helpline",
+      "phone": "112 / 1091",
+      "email": "support@varahi.gov",
+      "priority": 3
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc_1784480141152",
+      "userId": "u1",
+      "description": "Auto-SOS triggered via chat message: \"Someone is following me\"",
+      "chatSummary": "Intelligent risk detector raised alert for: \"Stalking\" with severity Critical",
+      "detectedIntent": "Stalking",
+      "riskScore": "Critical",
+      "timestamp": "2026-07-19T16:55:41.152Z",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "address": "Triggered from Chat Screen Coordinates"
+      },
+      "emergencyContactsNotified": true,
+      "status": "Active",
+      "aiRecommendation": "I am right here with you. Stay calm, keep moving, and follow these steps immediately:\n\n* **Head to a safe zone:** Walk directly toward a crowded area, a brightly lit street, or an active store (like a supermarket, pharmacy, or cafe). **Do not go home.**\n* **Call Emergency Services:** Dial **112** (or your local emergency number) immediately. \n* **Call a trusted contact:** Call a family member or friend right now. Keep them on the line and speak loudly so the person following you knows someone is listening.\n* **Stay alert:** Keep your head up and walk confidently. Do not look down at your phone while walking.\n* **Make noise:** If they get too close, scream \"FIRE!\" or \"HELP!\" to draw immediate attention from bystanders.\n\nYou are not alone. Get to a public, well-lit space right now. Tell me if you can see a safe shop or crowd nearby."
+    },
+    {
+      "id": "inc1",
+      "userId": "u1",
+      "description": "A dark sedan was slowly following me down 5th Avenue block for over 15 minutes. Chatbot triggered SOS.",
+      "chatSummary": "User felt unsafe while walking. Risk score Critical, emergency contacts alert sent.",
+      "detectedIntent": "Stalking",
+      "riskScore": "Critical",
+      "timestamp": "2026-07-18T16:25:12.888Z",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "address": "MG Road Metro, Bangalore, India"
+      },
+      "emergencyContactsNotified": true,
+      "status": "Resolved",
+      "aiRecommendation": "Seek shelter in public shops immediately. Keep calling your priority contacts. Avoid poorly lit alleyways."
+    },
+    {
+      "id": "inc2",
+      "userId": "u1",
+      "description": "Recieved harassing messages and blackmail attempts on social media platforms.",
+      "chatSummary": "Legal and cybercrime safety advice on handling stalkers and preservation of screenshot evidence.",
+      "detectedIntent": "Cybercrime",
+      "riskScore": "Medium",
+      "timestamp": "2026-07-17T16:25:12.888Z",
+      "location": {
+        "lat": 13.0827,
+        "lng": 80.2707,
+        "address": "T-Nagar, Chennai, India"
+      },
+      "emergencyContactsNotified": false,
+      "status": "Investigating",
+      "aiRecommendation": "File an official cyber complaint at www.cybercrime.gov.in. Block accounts and restrict profile accessibility."
+    }
+  ],
+  "anonymousReports": [
+    {
+      "id": "anon1",
+      "description": "High incidence of street harassment and dysfunctional street lights near the central bus terminal area after 8:00 PM.",
+      "location": {
+        "lat": 12.9279,
+        "lng": 77.6271,
+        "address": "Koramangala Bus Station, Bangalore"
+      },
+      "timestamp": "2026-07-19T04:25:12.888Z",
+      "severity": "Medium",
+      "status": "Reviewed"
+    },
+    {
+      "id": "anon2",
+      "description": "Suspicious group of individuals loitering near women's hostel gates and tailing students arriving late.",
+      "location": {
+        "lat": 13.0401,
+        "lng": 80.2425,
+        "address": "Nungambakkam Women's Hostel Area, Chennai"
+      },
+      "timestamp": "2026-07-19T16:25:12.888Z",
+      "severity": "High",
+      "status": "Pending"
+    }
+  ],
+  "settings": [
+    {
+      "userId": "u1",
+      "autoSOSOnCriticalDistress": true,
+      "smsAlertsEnabled": true,
+      "emailAlertsEnabled": true,
+      "continuousListeningEnabled": false,
+      "language": "en"
+    }
+  ],
+  "chatHistory": {
+    "session_u1": [
+      {
+        "id": "m1",
+        "sender": "system",
+        "text": "Welcome to Varahi AI. I am your safety companion. Share any safety concern, and I will assist you immediately.",
+        "timestamp": "2026-07-19T16:25:02.888Z"
+      },
+      {
+        "id": "m_1784480132111_u",
+        "sender": "user",
+        "text": "Someone is following me",
+        "timestamp": "2026-07-19T16:55:32.111Z"
+      },
+      {
+        "id": "m_1784480141155_b",
+        "sender": "bot",
+        "text": "I am right here with you. Stay calm, keep moving, and follow these steps immediately:\n\n* **Head to a safe zone:** Walk directly toward a crowded area, a brightly lit street, or an active store (like a supermarket, pharmacy, or cafe). **Do not go home.**\n* **Call Emergency Services:** Dial **112** (or your local emergency number) immediately. \n* **Call a trusted contact:** Call a family member or friend right now. Keep them on the line and speak loudly so the person following you knows someone is listening.\n* **Stay alert:** Keep your head up and walk confidently. Do not look down at your phone while walking.\n* **Make noise:** If they get too close, scream \"FIRE!\" or \"HELP!\" to draw immediate attention from bystanders.\n\nYou are not alone. Get to a public, well-lit space right now. Tell me if you can see a safe shop or crowd nearby.",
+        "timestamp": "2026-07-19T16:55:41.155Z",
+        "intent": "Stalking",
+        "riskScore": "Critical"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "r1",
+      "category": "Self-Defense",
+      "title": "Vulnerable Target Points & Strikes",
+      "content": "When confronted by an attacker, focus on high-impact vulnerable points: eyes (gouge or thumb strike), nose (palm strike upwards), throat (strike with web of hand), groin (kick or knee), and shins. Always keep your hands up between your face and the attacker, and yell 'BACK OFF!' loudly to attract public attention.",
+      "tags": [
+        "self-defense",
+        "physical-safety",
+        "tactics"
+      ]
+    },
+    {
+      "id": "r2",
+      "category": "Legal Rights",
+      "title": "Zero FIR Right - Indian Legal System",
+      "content": "Under Indian law, a woman has the right to file a 'Zero FIR' at any police station, regardless of where the crime was committed. The police station is legally required to accept the complaint, register it, and transfer it to the jurisdictional station. Refusal to register an FIR for a cognizable offense is punishable.",
+      "tags": [
+        "legal",
+        "rights",
+        "police",
+        "zero-fir"
+      ]
+    },
+    {
+      "id": "r3",
+      "category": "Legal Rights",
+      "title": "Right to Virtual Complaint & Protection",
+      "content": "A woman has the right to file complaints virtually via email or registered post. Furthermore, women cannot be arrested or detained after sunset and before sunrise except under exceptional circumstances with the permission of a judicial magistrate. If arrested, a female police officer must accompany her.",
+      "tags": [
+        "legal",
+        "rights",
+        "arrest",
+        "protection"
+      ]
+    },
+    {
+      "id": "r4",
+      "category": "Cyber Safety",
+      "title": "Handling Online Harassment and Stalking",
+      "content": "If you are being harassed or stalked online: 1. Do not delete evidence. Take high-resolution screenshots of profiles, messages, handles, and comments immediately. 2. Block the accounts. 3. Report the incident directly to www.cybercrime.gov.in or call national cybercrime helpline 1930. Protect your accounts with Multi-Factor Authentication (MFA).",
+      "tags": [
+        "cyber",
+        "harassment",
+        "cybercrime",
+        "stalking"
+      ]
+    },
+    {
+      "id": "r5",
+      "category": "Domestic Violence",
+      "title": "Domestic Violence Support and Protection Act",
+      "content": "The Protection of Women from Domestic Violence Act provides legal remedies, including protection orders, residence orders, and monetary relief. Victims or anyone reporting on their behalf can contact National Commission for Women (NCW) helpline (7827170170) or local child/women safety cells.",
+      "tags": [
+        "domestic-violence",
+        "support",
+        "legal"
+      ]
+    },
+    {
+      "id": "r6",
+      "category": "Travel Safety",
+      "title": "Safety Rules for Solo Commuters & Cabs",
+      "content": "When travelling solo or taking cabs: 1. Share your live trip details and ride screenshot with a trusted contact. 2. Verify child lock is disabled before entering the cab. 3. Always sit in the rear seat behind the driver to limit physical accessibility. 4. Keep your phone navigation active to monitor the route. If a deviation happens, immediately roll down windows and call emergency contacts or 112.",
+      "tags": [
+        "travel",
+        "commute",
+        "cab-safety"
+      ]
+    },
+    {
+      "id": "r7",
+      "category": "Public Transport",
+      "title": "Trains and Bus Emergency Procedures",
+      "content": "In trains or metro services, look for emergency helpline stickers. Indian Railways emergency helpline is 139. In metros, utilize the Emergency Talkback Unit (PECU) near doors to speak directly with the train operator. If in a bus, raise an alarm, notify the conductor, or press the panic buttons installed in smart state buses.",
+      "tags": [
+        "commute",
+        "train",
+        "metro",
+        "bus"
+      ]
+    },
+    {
+      "id": "r8",
+      "category": "First Aid",
+      "title": "First Aid for Physical Traumas or Panic",
+      "content": "If managing acute stress or panic: practice box-breathing (inhale 4s, hold 4s, exhale 4s, hold 4s). If physical injury is present: apply clean, firm direct pressure to bleeding wounds. Keep injured limbs elevated. Keep warm to avoid shock, and seek emergency hospital transport immediately.",
+      "tags": [
+        "first-aid",
+        "medical",
+        "panic",
+        "trauma"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Varahi",
+  "description": "Varahi is an intelligent full-stack AI women's safety assistant providing natural language chat, distress detection, real-time emergency coordinate reporting, safety resource grounding, and alert notifications.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
